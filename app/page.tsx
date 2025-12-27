@@ -49,7 +49,7 @@ export default function Home() {
               <div className="absolute -inset-4 bg-gradient-to-br from-gray-200 to-gray-100 rounded-3xl blur-xl opacity-50"></div>
               <div className="relative w-80 h-80 mx-auto rounded-2xl overflow-hidden shadow-2xl border-8 border-white">
                 <img
-                  src="/WhatsApp Image 2025-12-26 at 19.55.21.jpeg"
+                  src="https://media.licdn.com/dms/image/v2/D4E03AQEXqU8ZfdI1HA/profile-displayphoto-crop_800_800/B4EZmTm98EIMAI-/0/1759118095032?e=1768435200&v=beta&t=sssENu1BZyTfy_g49HwoKcQBQY80H1nq94ZtUD7aZIw"
                   alt="Junaid's Profile Picture"
                   className="w-full h-full object-cover"
                 />
