@@ -56,7 +56,7 @@ export default function ProfilePage() {
               {/* Education & Career */}
               <div className="mb-12">
                 <h3 className="text-xl font-bold text-gray-900 mb-4">
-                  📚 Education & Career
+                   Education & Career
                 </h3>
                 <div className="space-y-4">
                   <div className="flex items-start gap-4">
@@ -83,7 +83,7 @@ export default function ProfilePage() {
               {/* Tech Stack */}
               <div className="mb-12">
                 <h3 className="text-xl font-bold text-gray-900 mb-6">
-                  🔧 Tech Stack
+                   Tech Stack
                 </h3>
                 <div className="flex flex-wrap gap-3">
                   {[
@@ -104,7 +104,7 @@ export default function ProfilePage() {
               {/* Project Experience */}
               <div className="mb-12">
                 <h3 className="text-xl font-bold text-gray-900 mb-4">
-                  🛠️ Project Experience
+                   Project Experience
                 </h3>
                 <p className="text-gray-700 leading-relaxed mb-4">
                   Through my internship and personal learning, I've built multiple projects including:
@@ -141,7 +141,7 @@ export default function ProfilePage() {
               {/* Personal Philosophy */}
               <div>
                 <h3 className="text-xl font-bold text-gray-900 mb-4">
-                  💭 My Philosophy
+                   My Philosophy
                 </h3>
                 <p className="text-gray-700 leading-relaxed">
                   I enjoy learning new technologies, improving my problem-solving skills, and writing clean, maintainable code. My goal is to continue growing as a developer and move toward becoming a full-stack engineer, while building meaningful and impactful web applications.
