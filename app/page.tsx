@@ -1,4 +1,4 @@
-  "use client"
+"use client"
 
 import React from "react";
 
@@ -9,7 +9,7 @@ export default function Home() {
     const link = document.createElement('a');
     
     // Correct path: Files in public folder are accessible from root
-    link.href = '/MOHAMMED-JUNAID-FlowCV-Resume-20251209 (2).pdf'; // Path from root
+    link.href = '/MOHAMMED-JUNAID.VP-MERN-RESUME.pdf'; // Path from root
     link.download = 'Junaid_CV.pdf'; // Clean filename for download
     
     // Append to body, click, and remove
@@ -22,7 +22,7 @@ export default function Home() {
   const handleDownloadCVAternative = () => {
     try {
       const link = document.createElement('a');
-      link.href = '/MOHAMMED-JUNAID-FlowCV-Resume-20251209 (2).pdf';
+      link.href = '/MOHAMMED-JUNAID.VP-MERN-RESUME.pdf';
       link.download = 'Junaid_Resume.pdf';
       link.target = '_blank'; // Open in new tab as fallback
       
@@ -49,7 +49,7 @@ export default function Home() {
               <div className="absolute -inset-4 bg-gradient-to-br from-gray-200 to-gray-100 rounded-3xl blur-xl opacity-50"></div>
               <div className="relative w-80 h-80 mx-auto rounded-2xl overflow-hidden shadow-2xl border-8 border-white">
                 <img
-                  src="https://media.licdn.com/dms/image/v2/D4E03AQEXqU8ZfdI1HA/profile-displayphoto-crop_800_800/B4EZmTm98EIMAI-/0/1759118095032?e=1768435200&v=beta&t=sssENu1BZyTfy_g49HwoKcQBQY80H1nq94ZtUD7aZIw"
+                  src="https://media.licdn.com/dms/image/v2/D4E03AQEXqU8ZfdI1HA/profile-displayphoto-crop_800_800/B4EZmTm98EIMAI-/0/1759118095032?e=1770854400&v=beta&t=K1MKj3rwakeiwSH27A1fKbn9DsOesUPOhN4pDQGuvRo"
                   alt="Junaid's Profile Picture"
                   className="w-full h-full object-cover"
                 />
@@ -85,12 +85,13 @@ export default function Home() {
               <p className="text-gray-700 text-lg leading-relaxed tracking-wide">
                 I'm a passionate{" "}
                 <span className="font-semibold text-gray-900">
-                  Software Developer
+                  Full-Stack Developer
                 </span>{" "}
                 skilled in{" "}
                 <span className="font-medium text-gray-900">
                   HTML, CSS, JavaScript, React, Redux, Tailwind CSS,
-                  Bootstrap, TypeScript, and Next.js
+                  Bootstrap, TypeScript, Next.js, Node.js, Express.js,
+                  MongoDB, Postman, Axios, and Formik
                 </span>
                 . I enjoy building{" "}
                 <span className="italic text-gray-800">
@@ -100,10 +101,9 @@ export default function Home() {
                 <span className="font-medium text-blue-600">
                   clean, scalable code
                 </span>
-                . My goal is to continuously grow as a developer and move
-                toward{" "}
+                . My goal is to continuously grow as a developer and contribute to{" "}
                 <span className="font-semibold text-gray-900">
-                  full-stack expertise
+                  impactful full-stack projects
                 </span>
                 .
               </p>

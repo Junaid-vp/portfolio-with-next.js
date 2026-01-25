@@ -77,6 +77,48 @@ export default function SkillsPage() {
       level: "Advanced",
       color: "#F05032",
       description: "Version control, branching strategies, GitHub workflows"
+    },
+    {
+      name: "Node.js",
+      logo: "https://cdn.iconscout.com/icon/free/png-256/free-node-js-3521617-2945120.png",
+      level: "Advanced",
+      color: "#339933",
+      description: "Server-side JavaScript, Express framework, REST APIs, NPM"
+    },
+    {
+      name: "Express.js",
+      logo: "https://logowik.com/content/uploads/images/express-js1720895493.logowik.com.webp",
+      level: "Advanced",
+      color: "#000000",
+      description: "Web application framework, middleware, routing, API development"
+    },
+    {
+      name: "MongoDB",
+      logo: "https://cdn.iconscout.com/icon/free/png-256/free-mongodb-3521676-2945120.png",
+      level: "Advanced",
+      color: "#47A248",
+      description: "NoSQL database, document storage, aggregation, indexing, Mongoose ODM"
+    },
+    {
+      name: "Postman",
+      logo: "https://cdn.worldvectorlogo.com/logos/postman.svg",
+      level: "Advanced",
+      color: "#FF6C37",
+      description: "API testing, documentation, automation, and collaboration"
+    },
+    {
+      name: "Axios",
+      logo: "https://axios-http.com/assets/logo.svg",
+      level: "Advanced",
+      color: "#5A29E4",
+      description: "HTTP client, promise-based requests, interceptors, error handling"
+    },
+    {
+      name: "Formik",
+      logo: "https://user-images.githubusercontent.com/4060187/61057426-4e5a4600-a3c3-11e9-9114-630743e05814.png",
+      level: "Advanced",
+      color: "#0051CD",
+      description: "Form state management, validation, submission handling"
     }
   ]
 
@@ -145,14 +187,14 @@ export default function SkillsPage() {
                   <div className="flex justify-between text-xs">
                     <span className="text-gray-500">Proficiency</span>
                     <span className="font-medium text-gray-900">
-                      {skill.level === "Expert" ? "95%" : skill.name === "Redux" ? "90%" : "85%"}
+                      {skill.level === "Expert" ? "95%" : "90%"}
                     </span>
                   </div>
                   <div className="h-2 bg-gray-100 rounded-full overflow-hidden">
                     <div 
                       className="h-full rounded-full transition-all duration-1000 group-hover:scale-y-110"
                       style={{ 
-                        width: skill.level === "Expert" ? "95%" : skill.name === "Redux" ? "90%" : "85%",
+                        width: skill.level === "Expert" ? "95%" : "90%",
                         backgroundColor: skill.color 
                       }}
                     ></div>
@@ -169,7 +211,7 @@ export default function SkillsPage() {
             ))}
           </div>
 
-          {/* Skills Summary - Updated for 10 skills */}
+          {/* Skills Summary - Updated for 16 skills */}
           <div className="mt-20 bg-gray-50 rounded-2xl p-8 border border-gray-200">
             <div className="grid md:grid-cols-4 gap-8">
               <div className="text-center md:text-left">
@@ -185,9 +227,9 @@ export default function SkillsPage() {
               </div>
               
               <div className="text-center md:text-left">
-                <div className="text-2xl font-bold text-gray-900 mb-2">7</div>
+                <div className="text-2xl font-bold text-gray-900 mb-2">13</div>
                 <div className="text-gray-700 font-medium">Advanced Level</div>
-                <div className="text-sm text-gray-500">Including Redux, Next.js, TypeScript</div>
+                <div className="text-sm text-gray-500">Including Node.js, MongoDB, Next.js, TypeScript</div>
               </div>
               
               <div className="text-center md:text-left">
@@ -206,13 +248,19 @@ export default function SkillsPage() {
                 <div className="flex items-start gap-4">
                   <div className="w-2 h-2 mt-2 bg-gray-900 rounded-full"></div>
                   <p className="text-gray-600">
-                    <span className="font-semibold text-gray-900">React Ecosystem:</span> Specialized in React with Redux for state management, TypeScript for type safety
+                    <span className="font-semibold text-gray-900">MERN Stack Development:</span> Full-stack expertise with MongoDB, Express.js, React, and Node.js
                   </p>
                 </div>
                 <div className="flex items-start gap-4">
                   <div className="w-2 h-2 mt-2 bg-gray-900 rounded-full"></div>
                   <p className="text-gray-600">
                     <span className="font-semibold text-gray-900">Modern Frontend:</span> Next.js for full-stack capabilities, modern CSS with Tailwind/Bootstrap
+                  </p>
+                </div>
+                <div className="flex items-start gap-4">
+                  <div className="w-2 h-2 mt-2 bg-gray-900 rounded-full"></div>
+                  <p className="text-gray-600">
+                    <span className="font-semibold text-gray-900">API Development:</span> RESTful APIs with Express.js, testing with Postman, HTTP client with Axios
                   </p>
                 </div>
                 <div className="flex items-start gap-4">
@@ -230,16 +278,12 @@ export default function SkillsPage() {
             <h4 className="text-lg font-bold text-gray-900 mb-4">Skills Proficiency Legend</h4>
             <div className="flex flex-wrap gap-6">
               <div className="flex items-center gap-2">
-                <div className="w-4 h-4 bg-red-500 rounded-full"></div>
-                <span className="text-sm text-gray-600">Expert (95%)</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <div className="w-4 h-4 bg-purple-500 rounded-full"></div>
-                <span className="text-sm text-gray-600">Advanced (90%)</span>
+                <div className="w-4 h-4 bg-yellow-500 rounded-full"></div>
+                <span className="text-sm text-gray-600">Expert (95%) - JavaScript, React, Tailwind CSS</span>
               </div>
               <div className="flex items-center gap-2">
                 <div className="w-4 h-4 bg-blue-500 rounded-full"></div>
-                <span className="text-sm text-gray-600">Advanced (85%)</span>
+                <span className="text-sm text-gray-600">Advanced (90%) - 13 technologies including Node.js, MongoDB, Next.js</span>
               </div>
             </div>
           </div>
